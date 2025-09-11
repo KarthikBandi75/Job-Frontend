@@ -86,7 +86,7 @@ export default function JobModal({ isOpen, onClose, getJobs }) {
 const handleSaveDraft = () => {
     toast.info("Draft saved successfully!"); // ✅ info toast
     onClose(); // ✅ close modal on draft save
-    // optionally save to localStorage or backend here
+    // optionally save to localStorage or backend here 
   };
 
   const handleChange = (field, value) => {
