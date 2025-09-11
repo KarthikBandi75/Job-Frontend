@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+
+* {
+  font-family: Outfit;
+}
+
+.range-slider {
+  height: 2px !important;
+  background: #e5e7eb !important; /* gray-200 */
+}
+
+.range-slider__thumb {
+  width: 14px !important;
+  height: 14px !important;
+  background: #000 !important;
+  border: none !important;
+}
+
+.range-slider__range {
+  background: #000 !important;
+}
+
+::-webkit-scrollbar {
+  @apply hidden;
+}
