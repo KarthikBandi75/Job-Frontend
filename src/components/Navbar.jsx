@@ -15,39 +15,43 @@ export default function Navbar({onCreateJob,onFilter}) {
               </Link>
             </div>
 
-            {/* Nav Links */}
-            <div className="w-[613px] h-[48px] flex items-center justify-between text-gray-800 font-medium">
-            <Link
-              to="/"
-              className="w-[102px] h-[48px]  flex items-center justify-center hover:shadow-md rounded-md duration-200 hover:translate-x-0.5 hover:translate-y-0.5"
-            >
-              Home
-            </Link>
-            <Link
-              to="/"
-              className="w-[130px] h-[48px]  flex items-center justify-center hover:shadow-md rounded-md duration-200 hover:translate-x-0.5 hover:translate-y-0.5"
-            >
-              Find Jobs
-            </Link>
-            <Link
-              to="/"
-              className="w-[146px] h-[48px]  flex items-center justify-center hover:shadow-md rounded-md duration-200 hover:translate-x-0.5 hover:translate-y-0.5"
-            >
-              Find Talents
-            </Link>
-            <Link
-              to="/"
-              className="w-[123px] h-[48px]  flex items-center justify-center hover:shadow-md rounded-md duration-200 hover:translate-x-0.5 hover:translate-y-0.5"
-            >
-              About Us
-            </Link>
-            <Link
-              to="/"
-              className="w-[148px] h-[48px]  flex items-center justify-center hover:shadow-md rounded-md duration-200 hover:translate-x-0.5 hover:translate-y-0.5"
-            >
-              Testimonials
-            </Link>
-          </div>
+            {/*Links */}
+           <div className="w-[613px] h-[48px] flex items-center justify-between text-gray-800 font-medium">
+  <Link
+    to="/"
+    className="w-[102px] h-[48px] flex items-center justify-center rounded-md duration-200 hover:text-blue-500"
+  >
+    Home
+  </Link>
+
+  <Link
+    to="/"
+    className="w-[130px] h-[48px] flex items-center justify-center rounded-md duration-200 hover:text-blue-500"
+  >
+    Find Jobs
+  </Link>
+
+  <Link
+    to="/"
+    className="w-[146px] h-[48px] flex items-center justify-center rounded-md duration-200 hover:text-blue-500"
+  >
+    Find Talents
+  </Link>
+
+  <Link
+    to="/"
+    className="w-[123px] h-[48px] flex items-center justify-center rounded-md duration-200 hover:text-blue-500"
+  >
+    About Us
+  </Link>
+
+  <Link
+    to="/"
+    className="w-[148px] h-[48px] flex items-center justify-center rounded-md duration-200 hover:text-blue-500"
+  >
+    Testimonials
+  </Link>
+</div>
 
           {/* Create Job Button */}
           <button  onClick={onCreateJob}   
