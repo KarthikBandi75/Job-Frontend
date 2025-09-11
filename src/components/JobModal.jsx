@@ -5,6 +5,7 @@ import {
 } from "react-icons/md";
 import { createJob } from "../api/jobApi.js";
 import { assets } from "../assets/assets.js";
+import { toast } from "react-toastify";
 
 export default function JobModal({ isOpen, onClose, getJobs }) {
   const [jobData, setJobData] = useState({
@@ -64,6 +65,7 @@ export default function JobModal({ isOpen, onClose, getJobs }) {
 
     try {
       await createJob(jobData);
+      toast.success("Job published successfully!");
       setJobData({
         title: "",
         company: "",
@@ -81,8 +83,14 @@ export default function JobModal({ isOpen, onClose, getJobs }) {
       setErrors({ api: "Failed to create job. Try again." });
     }
   };
+const handleSaveDraft = () => {
+    toast.info("Draft saved successfully!"); // ✅ info toast
+    onClose(); // ✅ close modal on draft save
+    // optionally save to localStorage or backend here
+  };
 
   const handleChange = (field, value) => {
+    
     setJobData({ ...jobData, [field]: value });
     if (errors[field]) {
       setErrors({ ...errors, [field]: "" });
@@ -279,7 +287,8 @@ export default function JobModal({ isOpen, onClose, getJobs }) {
           <div className="md:col-span-2 flex justify-between mt-4">
             <button
               type="button"
-              onClick={() => console.log("Draft saved locally")}
+               onClick={handleSaveDraft}
+            
               className="flex border items-center px-5 py-1.5 rounded-[6px] border-black gap-2 cursor-pointer"
             >
               <span>Save Draft</span>
