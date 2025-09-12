@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://job-backend-production.up.railway.app/api/jobs",
+  baseURL: "https://job-backend-judw.onrender.com/api/jobs",
 });
 
 export const fetchJobs = (filters) => API.get("/all", { params: filters });
